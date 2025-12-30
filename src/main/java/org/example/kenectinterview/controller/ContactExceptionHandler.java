@@ -1,6 +1,5 @@
 package org.example.kenectinterview.controller;
 
-import java.net.URI;
 import java.time.Instant;
 import org.example.kenectinterview.exception.ExternalApiException;
 import org.example.kenectinterview.exception.PaginationException;

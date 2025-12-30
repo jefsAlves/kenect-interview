@@ -40,20 +40,20 @@ On Windows:
 mvnw.cmd spring-boot:run
 ```
 
-The application will start on **http://localhost:8086**
+The application will start on **http://localhost:8088**
 
 ### 2. Access the API
 
 Get all contacts:
 ```bash
-curl http://localhost:8086/contacts
+curl http://localhost:8088/contacts
 ```
 
 ### 3. View API Documentation
 
 Open your browser and navigate to:
-- **Swagger UI**: http://localhost:8086/swagger-ui.html
-- **OpenAPI Spec**: http://localhost:8086/v3/api-docs
+- **Swagger UI**: http://localhost:8088/swagger-ui.html
+- **OpenAPI Spec**: http://localhost:8088/v3/api-docs
 
 ## API Endpoints
 
@@ -84,7 +84,7 @@ Application settings can be found in `src/main/resources/application.properties`
 
 ```properties
 # Server Configuration
-server.port=8086
+server.port=8088
 
 # Kenect Labs API Configuration
 kenect.api.base-url=https://candidate-challenge-api-489237493095.us-central1.run.app
